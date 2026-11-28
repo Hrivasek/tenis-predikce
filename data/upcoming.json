@@ -1,5 +1,5 @@
 {
-"fetched": "2026-11-28T15:15:21+00:00",
+"fetched": "2026-11-28T16:45:40+00:00",
 "matches": [
 {
 "match_id": "187580",
@@ -781,14 +781,14 @@
 "qualifying": 0,
 "date": "2026-11-28T15:10Z",
 "time_valid": 1,
-"status": "live",
+"status": "final",
 "best_of": 3,
 "p1_id": "12957",
 "p1_name": "Guiomar Maristany Zuleta De Reales",
 "p2_id": "423",
 "p2_name": "Varvara Lepchenko",
-"winner": "",
-"score": "",
+"winner": "12957",
+"score": "6-0 6-2",
 "p1_country": "Spain",
 "p2_country": "USA",
 "tour": "wta"
@@ -833,12 +833,12 @@
 "best_of": 3,
 "p1_id": "-3",
 "p1_name": "TBD",
-"p2_id": "-4",
-"p2_name": "TBD",
+"p2_id": "12957",
+"p2_name": "Guiomar Maristany Zuleta De Reales",
 "winner": "",
 "score": "",
 "p1_country": "",
-"p2_country": "",
+"p2_country": "Spain",
 "tour": "wta"
 },
 {
