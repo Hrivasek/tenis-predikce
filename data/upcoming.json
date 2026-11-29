@@ -1,5 +1,5 @@
 {
-"fetched": "2026-11-29T15:42:06+00:00",
+"fetched": "2026-11-29T17:16:38+00:00",
 "matches": [
 {
 "match_id": "187580",
@@ -827,9 +827,9 @@
 "round": "Final",
 "round_order": 13,
 "qualifying": 0,
-"date": "2026-11-29T16:00Z",
+"date": "2026-11-29T16:10Z",
 "time_valid": 1,
-"status": "scheduled",
+"status": "live",
 "best_of": 3,
 "p1_id": "5878",
 "p1_name": "Veronika Erjavec",

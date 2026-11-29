@@ -1459,7 +1459,7 @@ match_id,tour,start,tourney,round,surface,p1_id,p1_name,p2_id,p2_name,p1_elo,p2_
 186831,wta,2026-11-27T21:25Z,IEB+ Argentina Open,Quarterfinal,Clay,4629,Alicia Herrero Linana,5749,Julia Riera,2339.8,2319.5,241,393,0.5226,2026-11-26T01:15+01:00,final,5749,7-5 6-1,v3,
 186841,wta,2026-11-28T15:00Z,IEB+ Argentina Open,Semifinal,Clay,12957,Guiomar Maristany Zuleta De Reales,423,Varvara Lepchenko,2415.8,2281.9,479,1205,0.6452,2026-11-27T23:20+01:00,final,12957,6-0 6-2,v3,
 186842,wta,2026-11-28T17:00Z,IEB+ Argentina Open,Semifinal,Clay,5878,Veronika Erjavec,5749,Julia Riera,2312.7,2339.8,460,394,0.4697,2026-11-28T01:15+01:00,final,5878,7-6(4) 6-1,v3,
-186843,wta,2026-11-29T16:00Z,IEB+ Argentina Open,Final,Clay,5878,Veronika Erjavec,12957,Guiomar Maristany Zuleta De Reales,2329.5,2434.4,461,480,0.3849,2026-11-28T20:01+01:00,scheduled,,,v3,
+186843,wta,2026-11-29T16:00Z,IEB+ Argentina Open,Final,Clay,5878,Veronika Erjavec,12957,Guiomar Maristany Zuleta De Reales,2329.5,2434.4,461,480,0.3849,2026-11-28T20:01+01:00,live,,,v3,
 186889,wta,2026-11-30T05:00Z,Quito Open,Round 1,Clay,-3,TBD,-4,TBD,1500.0,1500.0,0,0,0.5000,2026-11-27T01:15+01:00,scheduled,,,v3,
 186890,wta,2026-11-30T05:00Z,Quito Open,Round 1,Clay,-3,TBD,-4,TBD,1500.0,1500.0,0,0,0.5000,2026-11-27T01:15+01:00,scheduled,,,v3,
 186891,wta,2026-11-30T05:00Z,Quito Open,Round 1,Clay,-3,TBD,-4,TBD,1500.0,1500.0,0,0,0.5000,2026-11-27T01:15+01:00,scheduled,,,v3,
