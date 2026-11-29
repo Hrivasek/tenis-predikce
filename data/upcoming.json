@@ -1,5 +1,5 @@
 {
-"fetched": "2026-11-29T10:15:23+00:00",
+"fetched": "2026-11-29T13:09:22+00:00",
 "matches": [
 {
 "match_id": "187580",
@@ -2125,7 +2125,7 @@
 "qualifying": 0,
 "date": "2026-12-04T05:00Z",
 "time_valid": 0,
-"status": "other",
+"status": "scheduled",
 "best_of": 3,
 "p1_id": "-3",
 "p1_name": "TBD",
@@ -2149,7 +2149,7 @@
 "qualifying": 0,
 "date": "2026-12-04T05:00Z",
 "time_valid": 0,
-"status": "other",
+"status": "scheduled",
 "best_of": 3,
 "p1_id": "-3",
 "p1_name": "TBD",
@@ -2173,7 +2173,7 @@
 "qualifying": 0,
 "date": "2026-12-04T05:00Z",
 "time_valid": 0,
-"status": "other",
+"status": "scheduled",
 "best_of": 3,
 "p1_id": "-3",
 "p1_name": "TBD",
@@ -2317,7 +2317,7 @@
 "qualifying": 0,
 "date": "2026-12-06T05:00Z",
 "time_valid": 0,
-"status": "other",
+"status": "scheduled",
 "best_of": 3,
 "p1_id": "-3",
 "p1_name": "TBD",
