@@ -1,5 +1,5 @@
 {
-"fetched": "2026-11-29T17:16:38+00:00",
+"fetched": "2026-11-29T18:18:32+00:00",
 "matches": [
 {
 "match_id": "187580",
@@ -829,14 +829,14 @@
 "qualifying": 0,
 "date": "2026-11-29T16:10Z",
 "time_valid": 1,
-"status": "live",
+"status": "final",
 "best_of": 3,
 "p1_id": "5878",
 "p1_name": "Veronika Erjavec",
 "p2_id": "12957",
 "p2_name": "Guiomar Maristany Zuleta De Reales",
-"winner": "",
-"score": "",
+"winner": "5878",
+"score": "6-4 6-4",
 "p1_country": "Slovenia",
 "p2_country": "Spain",
 "tour": "wta"
