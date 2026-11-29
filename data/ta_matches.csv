@@ -7663,6 +7663,7 @@ slug,tour,start,surface,round,winner_id,winner_name,winner_ioc,loser_id,loser_na
 2026Monastir2Challenger,atp,2026-11-23,Hard,R32,212280,Giulio Perego,ITA,105841,Lorenzo Giustino,ITA,7-5 6-2
 2026Monastir2Challenger,atp,2026-11-23,Hard,SF,209937,Giorgio Tabacco,ITA,208431,Semen Pankin,RUS,6-3 6-3
 2026Monastir2Challenger,atp,2026-11-23,Hard,SF,210120,Gabriel Debru,FRA,106293,Kimmer Coppejans,BEL,5-7 7-6(3) 2-0 RET
+2026PlayfordChallenger,atp,2026-11-23,Hard,F,208013,Dane Sweeny,AUS,209262,Tristan Schoolkate,AUS,6-4 3-6 7-6(13)
 2026PlayfordChallenger,atp,2026-11-23,Hard,Q1,200166,Stefan Vujic,AUS,213591,Billy Suarez,USA,6-3 4-6 7-5
 2026PlayfordChallenger,atp,2026-11-23,Hard,Q1,202334,Jesse Delaney,AUS,207994,Chase Ferguson,AUS,6-3 1-6 6-4
 2026PlayfordChallenger,atp,2026-11-23,Hard,Q1,208382,Herman Hoeyeraal,NOR,210397,Yamato Sueoka,JPN,6-0 6-2
@@ -7750,6 +7751,8 @@ slug,tour,start,surface,round,winner_id,winner_name,winner_ioc,loser_id,loser_na
 2026SanSalvadorChallenger,atp,2026-11-23,Hard,R32,213603,Joaquin Guilleme,NIC,211570,Cesar Cruz,ESA,7-5 7-5
 2026SanSalvadorChallenger,atp,2026-11-23,Hard,R32,213653,Benjamin Willwerth,USA,127123,Mateus Alves,BRA,4-6 7-5 6-4
 2026SanSalvadorChallenger,atp,2026-11-23,Hard,R32,213932,Theodore Dean,USA,210386,Rafael Botran Neutze,GTM,6-3 1-0 RET
+2026SanSalvadorChallenger,atp,2026-11-23,Hard,SF,209355,Timo Legout,FRA,213036,Luis Guto Miguel,BRA,7-6(4) 4-1 RET
+2026SanSalvadorChallenger,atp,2026-11-23,Hard,SF,210545,Luis Carlos Alvarez,MEX,212455,Lucas Andrade Da Silva,BRA,7-6(5) 6-7(3) 6-4
 2026WTABuenosAires125,wta,2026-11-23,Clay,QF,201478,Varvara Lepchenko,USA,266671,Laura Samson,CZE,6-3 6-7(0) 6-4
 2026WTABuenosAires125,wta,2026-11-23,Clay,QF,215571,Guiomar Maristany Zuleta De Reales,ESP,214604,Maria Lourdes Carle,ARG,6-3 3-6 6-3
 2026WTABuenosAires125,wta,2026-11-23,Clay,QF,220662,Veronika Erjavec,SLO,220733,Carole Monnet,FRA,W/O
@@ -7795,6 +7798,7 @@ slug,tour,start,surface,round,winner_id,winner_name,winner_ioc,loser_id,loser_na
 2026WTABuenosAires125,wta,2026-11-23,Clay,R32,266671,Laura Samson,CZE,206345,Victoria Bosio,ARG,6-4 6-2
 2026WTABuenosAires125,wta,2026-11-23,Clay,SF,215571,Guiomar Maristany Zuleta De Reales,ESP,201478,Varvara Lepchenko,USA,6-0 6-2
 2026WTABuenosAires125,wta,2026-11-23,Clay,SF,220662,Veronika Erjavec,SLO,220699,Julia Riera,ARG,7-6(4) 6-1
+2026YokohamaChallenger,atp,2026-11-23,Hard,F,201987,Masamichi Imamura,JPN,211627,Hayato Matsuoka,JPN,6-3 7-5
 2026YokohamaChallenger,atp,2026-11-23,Hard,Q1,126208,Yusuke Takahashi,JPN,212258,Adhithya Ganesan,USA,6-3 6-2
 2026YokohamaChallenger,atp,2026-11-23,Hard,Q1,126283,Yunseong Chung,KOR,126135,Jumpei Yamasaki,JPN,7-5 6-4
 2026YokohamaChallenger,atp,2026-11-23,Hard,Q1,126878,David Poljak,CZE,210393,Maxim Zhukov,RUS,6-2 6-1
