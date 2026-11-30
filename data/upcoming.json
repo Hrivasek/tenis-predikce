@@ -1,5 +1,5 @@
 {
-"fetched": "2026-11-30T12:15:22+00:00",
+"fetched": "2026-11-30T13:15:30+00:00",
 "matches": [
 {
 "match_id": "187580",
@@ -925,14 +925,14 @@
 "qualifying": 0,
 "date": "2026-11-30T12:05Z",
 "time_valid": 1,
-"status": "live",
+"status": "final",
 "best_of": 3,
 "p1_id": "6259",
 "p1_name": "Darya Astakhova",
 "p2_id": "707",
 "p2_name": "Zhang Shuai",
-"winner": "",
-"score": "",
+"winner": "707",
+"score": "6-2 6-2",
 "p1_country": "Russia",
 "p2_country": "China",
 "tour": "wta"
@@ -947,7 +947,7 @@
 "round": "Round 1",
 "round_order": 1,
 "qualifying": 0,
-"date": "2026-11-30T13:30Z",
+"date": "2026-11-30T13:15Z",
 "time_valid": 1,
 "status": "scheduled",
 "best_of": 3,
@@ -1889,12 +1889,12 @@
 "best_of": 3,
 "p1_id": "12844",
 "p1_name": "Sarah Iliev",
-"p2_id": "-4",
-"p2_name": "TBD",
+"p2_id": "707",
+"p2_name": "Zhang Shuai",
 "winner": "",
 "score": "",
 "p1_country": "France",
-"p2_country": "",
+"p2_country": "China",
 "tour": "wta"
 },
 {
