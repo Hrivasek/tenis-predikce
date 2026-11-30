@@ -1,10 +1,10 @@
 {
  "2026AnkaraChallenger": {
   "city": "Ankara",
-  "complete": false,
+  "complete": true,
   "country": "Turkey",
-  "fetched": "2026-11-29T20:02:05",
-  "n": 47,
+  "fetched": "2026-11-30T20:00:20",
+  "n": 48,
   "source": "kalendář",
   "start": "2026-11-23",
   "surface": "Hard",
@@ -375,6 +375,17 @@
   "surface": "Clay",
   "tour": "atp"
  },
+ "2026ChisinauIndoorsChallenger": {
+  "city": "ChisinauIndoors",
+  "complete": false,
+  "country": "",
+  "fetched": "2026-11-30T20:00:54",
+  "n": 11,
+  "source": "home",
+  "start": "2026-11-30",
+  "surface": "",
+  "tour": "atp"
+ },
  "2026ColumbusChallenger": {
   "city": "Columbus",
   "complete": true,
@@ -465,10 +476,10 @@
  },
  "2026FlorianopolisChallenger": {
   "city": "Florianópolis",
-  "complete": false,
+  "complete": true,
   "country": "Brazil",
-  "fetched": "2026-11-29T20:02:12",
-  "n": 47,
+  "fetched": "2026-11-30T20:00:26",
+  "n": 48,
   "source": "kalendář",
   "start": "2026-11-23",
   "surface": "Clay",
@@ -612,12 +623,23 @@
  },
  "2026Hersonissos4Challenger": {
   "city": "Hersonissos",
-  "complete": false,
+  "complete": true,
   "country": "Greece",
-  "fetched": "2026-11-29T20:02:17",
-  "n": 44,
+  "fetched": "2026-11-30T20:00:32",
+  "n": 45,
   "source": "kalendář",
   "start": "2026-11-23",
+  "surface": "Hard",
+  "tour": "atp"
+ },
+ "2026Hersonissos5Challenger": {
+  "city": "Hersonissos",
+  "complete": false,
+  "country": "Greece",
+  "fetched": "2026-11-30T20:00:15",
+  "n": 11,
+  "source": "home",
+  "start": "2026-11-09",
   "surface": "Hard",
   "tour": "atp"
  },
@@ -906,10 +928,10 @@
  },
  "2026Monastir2Challenger": {
   "city": "Monastir",
-  "complete": false,
+  "complete": true,
   "country": "Tunisia",
-  "fetched": "2026-11-29T20:02:23",
-  "n": 48,
+  "fetched": "2026-11-30T20:00:37",
+  "n": 49,
   "source": "kalendář",
   "start": "2026-11-23",
   "surface": "Hard",
@@ -1356,10 +1378,10 @@
  },
  "2026SanSalvadorChallenger": {
   "city": "San Salvador",
-  "complete": false,
+  "complete": true,
   "country": "El Salvador",
-  "fetched": "2026-11-29T20:02:34",
-  "n": 43,
+  "fetched": "2026-11-30T20:00:43",
+  "n": 44,
   "source": "kalendář",
   "start": "2026-11-23",
   "surface": "Hard",
@@ -1455,6 +1477,17 @@
   "surface": "Hard",
   "tour": "atp"
  },
+ "2026SomaBayChallenger": {
+  "city": "SomaBay",
+  "complete": false,
+  "country": "",
+  "fetched": "2026-11-30T20:01:00",
+  "n": 12,
+  "source": "home",
+  "start": "2026-11-30",
+  "surface": "",
+  "tour": "atp"
+ },
  "2026SydneyChallenger": {
   "city": "Sydney",
   "complete": true,
@@ -1521,6 +1554,17 @@
   "surface": "Clay",
   "tour": "atp"
  },
+ "2026TemucoChallenger": {
+  "city": "Temuco",
+  "complete": false,
+  "country": "",
+  "fetched": "2026-11-30T20:01:05",
+  "n": 10,
+  "source": "home",
+  "start": "2026-11-30",
+  "surface": "",
+  "tour": "atp"
+ },
  "2026TiburonChallenger": {
   "city": "Tiburon",
   "complete": true,
@@ -1552,6 +1596,17 @@
   "source": "kalendář",
   "start": "2026-07-06",
   "surface": "Clay",
+  "tour": "atp"
+ },
+ "2026TrnavaChallenger": {
+  "city": "Trnava",
+  "complete": false,
+  "country": "",
+  "fetched": "2026-11-30T20:01:11",
+  "n": 10,
+  "source": "home",
+  "start": "2026-11-30",
+  "surface": "",
   "tour": "atp"
  },
  "2026TroyesChallenger": {
@@ -1643,6 +1698,18 @@
   "surface": "Hard",
   "tour": "wta"
  },
+ "2026WTAAngers125": {
+  "candidates": [
+   "2026WTAAngers125"
+  ],
+  "city": "Angers",
+  "complete": false,
+  "country": "France",
+  "source": "kalendář",
+  "start": "2026-11-30",
+  "surface": "Hard",
+  "tour": "wta"
+ },
  "2026WTAAnkara125": {
   "city": "Ankara",
   "complete": true,
@@ -1713,10 +1780,10 @@
  },
  "2026WTABuenosAires125": {
   "city": "Buenos Aires",
-  "complete": false,
+  "complete": true,
   "country": "Argentina",
-  "fetched": "2026-11-29T20:02:40",
-  "n": 30,
+  "fetched": "2026-11-30T20:00:48",
+  "n": 31,
   "source": "kalendář",
   "start": "2026-11-23",
   "surface": "Clay",
@@ -1999,6 +2066,17 @@
   "n": 42,
   "source": "kalendář",
   "start": "2026-10-26",
+  "surface": "Clay",
+  "tour": "wta"
+ },
+ "2026WTAQuito125": {
+  "city": "Quito",
+  "complete": false,
+  "country": "Ecuador",
+  "fetched": "2026-11-30T20:01:16",
+  "n": 0,
+  "source": "home",
+  "start": "2026-11-30",
   "surface": "Clay",
   "tour": "wta"
  },
