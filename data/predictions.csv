@@ -1475,7 +1475,7 @@ match_id,tour,start,tourney,round,surface,p1_id,p1_name,p2_id,p2_name,p1_elo,p2_
 186871,wta,2026-12-01T09:00Z,Open Angers Loire Trélazé,Round 1,Hard,17107,Samira De Stefano,5352,Mina Hodzic,2253.1,2035.4,225,296,0.7256,2026-11-28T20:01+01:00,final,5352,6-3 6-2,v3,
 186864,wta,2026-12-01T10:30Z,Open Angers Loire Trélazé,Round 1,Hard,18950,Rositsa Dencheva,8681,Weronika Falkowska,2203.1,2060.8,136,383,0.6537,2026-11-28T20:01+01:00,final,8681,6-4 6-2,v3,
 186851,wta,2026-12-01T12:00Z,Open Angers Loire Trélazé,Round 1,Hard,19153,Lidia Encheva,2910,Greet Minnen,2115.6,2429.6,154,592,0.1974,2026-11-28T20:01+01:00,final,2910,6-1 6-2,v3,
-186858,wta,2026-12-01T13:35Z,Open Angers Loire Trélazé,Round 1,Hard,6061,Elsa Jacquemot,18648,Liv Boulard,2272.4,1552.3,410,51,0.9615,2026-11-28T20:01+01:00,scheduled,,,v3,
+186858,wta,2026-12-01T13:35Z,Open Angers Loire Trélazé,Round 1,Hard,6061,Elsa Jacquemot,18648,Liv Boulard,2272.4,1552.3,410,51,0.9615,2026-11-28T20:01+01:00,live,,,v3,
 186856,wta,2026-12-01T15:00Z,Open Angers Loire Trélazé,Round 1,Hard,14566,Aliona Falei,15850,Alice Soulie,2322.4,1654.1,283,68,0.9519,2026-11-28T20:01+01:00,scheduled,,,v3,
 186889,wta,2026-12-01T15:00Z,Quito Open,Round 1,Clay,5749,Julia Riera,19262,Justina Gonzalez Daniele,2321.9,1995.0,395,157,0.8116,2026-11-30T06:34+01:00,scheduled,,,v3,
 186892,wta,2026-12-01T15:00Z,Quito Open,Round 1,Clay,11971,Fernanda Labrana,19256,Lourdes Ayala,1958.9,1500.2,278,111,0.8858,2026-11-30T23:15+01:00,scheduled,,,v3,
