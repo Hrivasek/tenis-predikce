@@ -6870,6 +6870,12 @@ slug,tour,start,surface,round,winner_id,winner_name,winner_ioc,loser_id,loser_na
 2026Hersonissos5Challenger,atp,2026-11-09,Hard,Q1,210722,Viktor Markov,BUL,208027,Alex Jones,USA,6-3 6-2
 2026Hersonissos5Challenger,atp,2026-11-09,Hard,Q1,211323,Jacopo Bilardo,ITA,212595,Evangelos Kypriotis,GRE,6-1 6-1
 2026Hersonissos5Challenger,atp,2026-11-09,Hard,Q1,211667,Matteo Fondriest,ITA,149153,Gabriele Volpi,ITA,6-2 7-6(4)
+2026Hersonissos5Challenger,atp,2026-11-09,Hard,Q2,207404,Miles Jones,USA,211667,Matteo Fondriest,ITA,6-3 6-1
+2026Hersonissos5Challenger,atp,2026-11-09,Hard,Q2,209337,Luca Castagnola,ITA,210076,Ioannis Kountourakis,GRE,6-3 6-7(2) 6-4
+2026Hersonissos5Challenger,atp,2026-11-09,Hard,Q2,210447,Leo Raquillet,FRA,207547,Bruno Pujol Navarro,ESP,7-5 6-4
+2026Hersonissos5Challenger,atp,2026-11-09,Hard,Q2,210595,Jiri Cizek,CZE,210722,Viktor Markov,BUL,6-3 6-3
+2026Hersonissos5Challenger,atp,2026-11-09,Hard,Q2,211323,Jacopo Bilardo,ITA,202209,Imanol Lopez Morillo,ESP,6-3 6-3
+2026Hersonissos5Challenger,atp,2026-11-09,Hard,R32,212219,Mees Rottgering,NED,212305,Juan Cruz Martin Manzano,ITA,6-3 6-2
 2026KnoxvilleChallenger,atp,2026-11-09,Hard,F,206889,Clement Chidekh,FRA,209406,Abedallah Shelbayh,JOR,6-1 2-0 RET
 2026KnoxvilleChallenger,atp,2026-11-09,Hard,Q1,106283,Mitchell Krueger,USA,209079,Samir Banerjee,USA,6-4 6-7(6) 6-1
 2026KnoxvilleChallenger,atp,2026-11-09,Hard,Q1,144972,Geoffrey Blancaneaux,FRA,210034,Shunsuke Mitsui,JPN,7-5 6-4
@@ -7870,6 +7876,19 @@ slug,tour,start,surface,round,winner_id,winner_name,winner_ioc,loser_id,loser_na
 2026ChisinauIndoorsChallenger,atp,2026-11-30,,Q1,212589,Luka Talan Lopatic,SLO,206479,S Mert Ozdemir,TUR,6-1 6-4
 2026ChisinauIndoorsChallenger,atp,2026-11-30,,Q1,212888,Rares Teodor Pieleanu,ROU,211364,Mihai Alexandru Coman,ROU,6-4 6-1
 2026ChisinauIndoorsChallenger,atp,2026-11-30,,Q1,213103,Viktor Frydrych,GBR,149267,Andrea Colombo,ITA,4-6 6-4 7-6(3)
+2026ChisinauIndoorsChallenger,atp,2026-11-30,,Q2,117356,Cem Ilkel,TUR,213103,Viktor Frydrych,GBR,6-1 6-0
+2026ChisinauIndoorsChallenger,atp,2026-11-30,,Q2,207408,Niklas Guttau,GER,209115,Oliver Okonkwo,GBR,7-6(4) 3-6 7-5
+2026ChisinauIndoorsChallenger,atp,2026-11-30,,Q2,208586,Joshua Sheehy,USA,202346,Ben Jones,GBR,7-6(5) 7-5
+2026ChisinauIndoorsChallenger,atp,2026-11-30,,Q2,209164,Lorenzo Rottoli,ITA,207331,Vladislav Melnic,ROU,6-7(5) 7-6(2) 6-3
+2026ChisinauIndoorsChallenger,atp,2026-11-30,,Q2,212589,Luka Talan Lopatic,SLO,208605,Mario Gonzalez Fernandez,ESP,6-3 7-5
+2026ChisinauIndoorsChallenger,atp,2026-11-30,,Q2,212888,Rares Teodor Pieleanu,ROU,206916,Joshua Charlton,AUS,3-6 6-1 6-2
+2026ChisinauIndoorsChallenger,atp,2026-11-30,,R32,105430,Radu Albot,MDA,117356,Cem Ilkel,TUR,6-2 1-6 6-3
+2026ChisinauIndoorsChallenger,atp,2026-11-30,,R32,202420,Aidan Mchugh,GBR,212888,Rares Teodor Pieleanu,ROU,7-6(4) 6-3
+2026ChisinauIndoorsChallenger,atp,2026-11-30,,R32,208902,Johannus Monday,GBR,144716,Oleg Prihodko,UKR,4-4 RET
+2026ChisinauIndoorsChallenger,atp,2026-11-30,,R32,209928,Kalin Ivanovski,MKD,106187,Denis Yevseyev,KAZ,6-2 6-1
+2026ChisinauIndoorsChallenger,atp,2026-11-30,,R32,212225,Thomas Faurel,FRA,207408,Niklas Guttau,GER,6-1 6-1
+2026ChisinauIndoorsChallenger,atp,2026-11-30,,R32,212589,Luka Talan Lopatic,SLO,211566,Patrick Schoen,SUI,5-7 6-3 7-6(4)
+2026ChisinauIndoorsChallenger,atp,2026-11-30,,R32,212756,Nikita Bilozertsev,UKR,209510,Nino Ehrenschneider,GER,6-1 6-1
 2026SomaBayChallenger,atp,2026-11-30,,Q1,130247,Anton Chekhov,RUS,209204,Iiro Vasa,FIN,4-6 6-4 7-6(1)
 2026SomaBayChallenger,atp,2026-11-30,,Q1,207457,Wojciech Marek,POL,214184,Finn Reilly,GBR,6-2 6-3
 2026SomaBayChallenger,atp,2026-11-30,,Q1,208855,Christopher Papa,USA,214457,Brian Dal Zilio,BUL,6-3 6-3
@@ -7881,7 +7900,21 @@ slug,tour,start,surface,round,winner_id,winner_name,winner_ioc,loser_id,loser_na
 2026SomaBayChallenger,atp,2026-11-30,,Q1,213023,Filippo Francesco Garbero,ITA,210723,Liam Hignett,GBR,6-3 6-0
 2026SomaBayChallenger,atp,2026-11-30,,Q1,214126,Matteo Sciahbasi,ITA,210101,Simone Agostini,ITA,2-6 6-2 6-0
 2026SomaBayChallenger,atp,2026-11-30,,Q1,214551,Marwan Ehab,EGY,210456,Karim Ibrahim,EGY,7-6(5) 2-6 7-6(3)
+2026SomaBayChallenger,atp,2026-11-30,,Q2,207457,Wojciech Marek,POL,210339,Jannik Maute,GER,6-4 6-1
+2026SomaBayChallenger,atp,2026-11-30,,Q2,209360,Samir Hamza Reguig,ALG,208876,Egor Agafonov,RUS,6-1 6-2
+2026SomaBayChallenger,atp,2026-11-30,,Q2,210393,Maxim Zhukov,RUS,213023,Filippo Francesco Garbero,ITA,3-6 7-5 6-2
+2026SomaBayChallenger,atp,2026-11-30,,Q2,212852,Kacper Szymkowiak,POL,208855,Christopher Papa,USA,6-3 3-6 6-4
 2026SomaBayChallenger,atp,2026-11-30,,Q2,214126,Matteo Sciahbasi,ITA,212499,Vardan Manukyan,RUS,5-1 RET
+2026SomaBayChallenger,atp,2026-11-30,,Q2,214551,Marwan Ehab,EGY,130247,Anton Chekhov,RUS,7-6(4) 6-4
+2026SomaBayChallenger,atp,2026-11-30,,R32,125847,Jelle Sels,NED,209360,Samir Hamza Reguig,ALG,6-0 6-4
+2026SomaBayChallenger,atp,2026-11-30,,R32,126340,Viktor Durasovic,NOR,209951,Petr Bar Biryukov,RUS,6-1 7-6(3)
+2026SomaBayChallenger,atp,2026-11-30,,R32,207407,Peter Makk,HUN,214126,Matteo Sciahbasi,ITA,6-3 6-4
+2026SomaBayChallenger,atp,2026-11-30,,R32,208240,Alexandr Binda,ITA,210393,Maxim Zhukov,RUS,3-4 RET
+2026SomaBayChallenger,atp,2026-11-30,,R32,208518,Hazem Naw,SYR,105841,Lorenzo Giustino,ITA,3-6 6-4 6-4
+2026SomaBayChallenger,atp,2026-11-30,,R32,209209,Filip Misolic,AUT,210198,George Lazarov,BUL,7-5 7-5
+2026SomaBayChallenger,atp,2026-11-30,,R32,209403,Faris Zakaryia,EGY,209278,Alec Beckley,RSA,3-6 6-4 6-3
+2026SomaBayChallenger,atp,2026-11-30,,R32,210200,Yanaki Milev,BUL,212630,Aaron Funk,GER,6-4 7-6(6)
+2026SomaBayChallenger,atp,2026-11-30,,R32,210425,Svyatoslav Gulin,RUS,200297,Aziz Ouakaa,TUN,2-6 6-1 6-4
 2026TemucoChallenger,atp,2026-11-30,,Q1,105156,Federico Zeballos,BOL,213376,Jeffrey Fradkin,USA,7-6(6) 6-2
 2026TemucoChallenger,atp,2026-11-30,,Q1,106262,Boris Arias,BOL,214525,Mario Andre Galarraga,ECU,6-3 6-2
 2026TemucoChallenger,atp,2026-11-30,,Q1,207831,Ignacio Antonio Becerra Otarola,CHI,124045,Lawrence Bataljin,AUS,6-2 6-4
@@ -7892,6 +7925,15 @@ slug,tour,start,surface,round,winner_id,winner_name,winner_ioc,loser_id,loser_na
 2026TemucoChallenger,atp,2026-11-30,,Q1,211386,Alessio Vasquez Gehrke,GER,211658,Tomas Martinez,ARG,6-4 6-3
 2026TemucoChallenger,atp,2026-11-30,,Q1,212481,Federico Aguilar Cardozo,URU,214764,Vitor Costa Goncalves,BRA,6-1 6-1
 2026TemucoChallenger,atp,2026-11-30,,Q1,214393,Matias Olivero Vidal,CHI,208613,Ezequiel Monferrer,ARG,3-6 6-3 6-2
+2026TemucoChallenger,atp,2026-11-30,,Q2,207831,Ignacio Antonio Becerra Otarola,CHI,210507,Nicolas Villalon,CHI,6-0 6-2
+2026TemucoChallenger,atp,2026-11-30,,Q2,208051,Axel Nefve,USA,214393,Matias Olivero Vidal,CHI,6-4 6-1
+2026TemucoChallenger,atp,2026-11-30,,Q2,208057,Diego Fernandez Flores,CHI,105868,Wilson Leite,BRA,6-4 7-6(6)
+2026TemucoChallenger,atp,2026-11-30,,Q2,210403,Ivan Dreycopp,ARG,208927,Milledge Cossu,USA,6-2 7-5
+2026TemucoChallenger,atp,2026-11-30,,Q2,211386,Alessio Vasquez Gehrke,GER,106262,Boris Arias,BOL,WO
+2026TemucoChallenger,atp,2026-11-30,,Q2,212481,Federico Aguilar Cardozo,URU,105156,Federico Zeballos,BOL,7-6(4) 2-6 7-6(4)
+2026TemucoChallenger,atp,2026-11-30,,R32,126125,Maxime Janvier,FRA,213393,Breno Braga,BRA,6-4 6-2
+2026TemucoChallenger,atp,2026-11-30,,R32,208386,Matt Kuhar,USA,105180,Daniel Dutra Da Silva,BRA,6-4 6-3
+2026TemucoChallenger,atp,2026-11-30,,R32,212785,Carlos Maria Zarate,ARG,212601,Luka Bojicic Ono,BRA,6-3 6-4
 2026TrnavaChallenger,atp,2026-11-30,,Q1,104920,Denys Molchanov,UKR,109318,Pawel Cias,POL,WO
 2026TrnavaChallenger,atp,2026-11-30,,Q1,127087,Dominik Recek,CZE,212669,Botond Kisantal,HUN,6-4 7-6(3)
 2026TrnavaChallenger,atp,2026-11-30,,Q1,202398,Michael Vrbensky,CZE,209346,Stijn Pel,NED,7-5 6-2
@@ -7902,7 +7944,25 @@ slug,tour,start,surface,round,winner_id,winner_name,winner_ioc,loser_id,loser_na
 2026TrnavaChallenger,atp,2026-11-30,,Q1,212405,Gavin Young,USA,213388,Daniel Blazka,CZE,6-0 6-1
 2026TrnavaChallenger,atp,2026-11-30,,Q1,213619,Oskari Paldanius,FIN,214862,Andriy Poritskyi,UKR,6-1 6-2
 2026TrnavaChallenger,atp,2026-11-30,,Q1,214635,Alexandr Tiutchenko,UKR,202089,Aleksandr Braynin,UKR,3-6 6-4 6-4
+2026TrnavaChallenger,atp,2026-11-30,,Q2,127087,Dominik Recek,CZE,210537,Josip Simundza,CRO,6-4 5-7 7-5
+2026TrnavaChallenger,atp,2026-11-30,,Q2,202398,Michael Vrbensky,CZE,200456,Martin Borisiouk,BLR,6-1 7-5
+2026TrnavaChallenger,atp,2026-11-30,,Q2,212068,Stepan Baum,CZE,210145,John Sperle,GER,4-6 6-1 7-6(5)
+2026TrnavaChallenger,atp,2026-11-30,,Q2,212405,Gavin Young,USA,211564,Brian Bozemoj,NED,6-2 6-3
+2026TrnavaChallenger,atp,2026-11-30,,Q2,213619,Oskari Paldanius,FIN,104920,Denys Molchanov,UKR,6-2 6-4
+2026TrnavaChallenger,atp,2026-11-30,,Q2,214318,Michael Savano,USA,214635,Alexandr Tiutchenko,UKR,6-1 6-2
+2026TrnavaChallenger,atp,2026-11-30,,R32,209984,Milos Karol,SVK,209931,Lukas Pokorny,SVK,2-6 7-6(3) 7-6(7)
+2026TrnavaChallenger,atp,2026-11-30,,R32,210285,Sebastian Sorger,AUT,210159,Tomas Lanik,SVK,3-6 7-5 6-1
+2026TrnavaChallenger,atp,2026-11-30,,R32,210557,Petr Brunclik,CZE,214318,Michael Savano,USA,6-1 6-4
+2026TrnavaChallenger,atp,2026-11-30,,R32,210714,Robin Catry,FRA,210558,Hynek Barton,CZE,3-6 6-1 2-0 RET
+2026TrnavaChallenger,atp,2026-11-30,,R32,211501,Kenta Miyoshi,JPN,123921,Calvin Hemery,FRA,6-3 6-4
+2026TrnavaChallenger,atp,2026-11-30,,R32,211673,Duncan Chan,CAN,105413,Andrej Martin,SVK,6-3 6-4
+2026TrnavaChallenger,atp,2026-11-30,,R32,212241,Carlo Alberto Caniato,ITA,210754,Jan Hrazdil,CZE,6-1 6-2
 2026WTAQuito125,wta,2026-11-30,Clay,R16,201555,Polona Hercog,SLO,221220,Lea Ma,USA,6-3 6-2
 2026WTAQuito125,wta,2026-11-30,Clay,R16,206007,Laura Pigossi,BRA,211987,Valentina Vargas,COL,6-0 6-3
 2026WTAQuito125,wta,2026-11-30,Clay,R16,206430,Carolina Alves,BRA,220164,Maria Aran Teixido Garcia,ESP,6-2 6-2
+2026WTAQuito125,wta,2026-11-30,Clay,R16,213583,Tatjana Maria,GER,260709,Sol Ailin Larraya Guidi,ARG,7-5 6-1
+2026WTAQuito125,wta,2026-11-30,Clay,R16,213998,Ipek Oz,TUR,221988,Bianca Jolie Fernandez,CAN,6-2 6-1
 2026WTAQuito125,wta,2026-11-30,Clay,R16,214992,Zhibek Kulambayeva,KAZ,211820,Martina Colmegna,ITA,6-1 6-7(3) 7-5
+2026WTAQuito125,wta,2026-11-30,Clay,R16,219625,Fernanda Labrana,CHI,236968,Lourdes Ayala,ARG,4-6 6-2 6-2
+2026WTAQuito125,wta,2026-11-30,Clay,R16,220699,Julia Riera,ARG,260708,Justina Maria Gonzalez Daniele,ARG,6-1 6-1
+2026WTAQuito125,wta,2026-11-30,Clay,R16,221209,Anastasia Zolotareva,RUS,266671,Laura Samson,CZE,1-6 7-6(5) 3-1 RET
