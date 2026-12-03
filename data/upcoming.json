@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-03T12:15:27+00:00",
+"fetched": "2026-12-03T13:15:23+00:00",
 "matches": [
 {
 "match_id": "186907",
@@ -1069,14 +1069,14 @@
 "qualifying": 0,
 "date": "2026-12-03T10:05Z",
 "time_valid": 1,
-"status": "live",
+"status": "final",
 "best_of": 3,
 "p1_id": "14080",
 "p1_name": "Veronika Podrez",
 "p2_id": "8681",
 "p2_name": "Weronika Falkowska",
-"winner": "",
-"score": "",
+"winner": "8681",
+"score": "7-6(5) 6-7(4) 6-2",
 "p1_country": "Ukraine",
 "p2_country": "Poland",
 "tour": "wta"
@@ -1091,9 +1091,9 @@
 "round": "Round 2",
 "round_order": 2,
 "qualifying": 0,
-"date": "2026-12-03T12:20Z",
+"date": "2026-12-03T13:05Z",
 "time_valid": 1,
-"status": "scheduled",
+"status": "live",
 "best_of": 3,
 "p1_id": "2848",
 "p1_name": "Oceane Dodin",
