@@ -115,6 +115,18 @@
   "surface": "Hard",
   "tour": "atp"
  },
+ "2026Bogota2Challenger": {
+  "candidates": [
+   "2026Bogota2Challenger"
+  ],
+  "city": "Bogotá",
+  "complete": false,
+  "country": "Colombia",
+  "source": "kalendář",
+  "start": "2026-11-30",
+  "surface": "Clay",
+  "tour": "atp"
+ },
  "2026BogotaChallenger": {
   "city": "Bogotá",
   "complete": true,
@@ -363,6 +375,18 @@
   "surface": "Hard",
   "tour": "atp"
  },
+ "2026Chisinau2Challenger": {
+  "candidates": [
+   "2026Chisinau2Challenger"
+  ],
+  "city": "Chișinău",
+  "complete": false,
+  "country": "Moldova",
+  "source": "kalendář",
+  "start": "2026-11-30",
+  "surface": "Hard",
+  "tour": "atp"
+ },
  "2026ChisinauChallenger": {
   "city": "Chișinău",
   "complete": true,
@@ -379,7 +403,7 @@
   "city": "ChisinauIndoors",
   "complete": false,
   "country": "",
-  "fetched": "2026-12-02T20:00:19",
+  "fetched": "2026-12-03T09:02:34",
   "n": 36,
   "source": "home",
   "start": "2026-11-30",
@@ -636,10 +660,10 @@
   "city": "Hersonissos",
   "complete": false,
   "country": "Greece",
-  "fetched": "2026-12-02T20:00:14",
+  "fetched": "2026-12-03T09:02:39",
   "n": 27,
-  "source": "home",
-  "start": "2026-11-09",
+  "source": "kalendář",
+  "start": "2026-11-30",
   "surface": "Hard",
   "tour": "atp"
  },
@@ -1558,8 +1582,8 @@
   "city": "Temuco",
   "complete": false,
   "country": "",
-  "fetched": "2026-12-02T20:00:31",
-  "n": 32,
+  "fetched": "2026-12-03T10:16:19",
+  "n": 36,
   "source": "home",
   "start": "2026-11-30",
   "surface": "",
@@ -1602,7 +1626,7 @@
   "city": "Trnava",
   "complete": false,
   "country": "",
-  "fetched": "2026-12-02T20:00:36",
+  "fetched": "2026-12-03T10:16:25",
   "n": 36,
   "source": "home",
   "start": "2026-11-30",
@@ -1702,8 +1726,8 @@
   "city": "Angers",
   "complete": false,
   "country": "France",
-  "fetched": "2026-12-02T20:00:41",
-  "n": 18,
+  "fetched": "2026-12-03T10:16:30",
+  "n": 20,
   "source": "kalendář",
   "start": "2026-11-30",
   "surface": "Hard",
@@ -2072,8 +2096,8 @@
   "city": "Quito",
   "complete": false,
   "country": "Ecuador",
-  "fetched": "2026-12-02T20:00:47",
-  "n": 18,
+  "fetched": "2026-12-03T10:16:35",
+  "n": 19,
   "source": "home",
   "start": "2026-11-30",
   "surface": "Clay",

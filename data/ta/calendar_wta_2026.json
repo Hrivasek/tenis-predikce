@@ -1,5 +1,5 @@
 {
-"fetched": "2026-11-26T20:10:09",
+"fetched": "2026-12-03T09:02:24",
 "events": [
 {
 "week": "2026-01-05",
@@ -525,6 +525,14 @@
 "week": "2026-11-30",
 "name": "Open Angers Loire Trélazé",
 "city": "Angers",
+"country": "France",
+"surface": "Hard",
+"nth": 1
+},
+{
+"week": "2026-12-14",
+"name": "Open BLS de Limoges",
+"city": "Limoges",
 "country": "France",
 "surface": "Hard",
 "nth": 1
