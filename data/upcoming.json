@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-04T09:15:28+00:00",
+"fetched": "2026-12-04T14:37:09+00:00",
 "matches": [
 {
 "match_id": "186907",
@@ -1283,16 +1283,16 @@
 "round": "Quarterfinal",
 "round_order": 10,
 "qualifying": 0,
-"date": "2026-12-04T12:30Z",
+"date": "2026-12-04T13:00Z",
 "time_valid": 1,
-"status": "scheduled",
+"status": "final",
 "best_of": 3,
 "p1_id": "5352",
 "p1_name": "Mina Hodzic",
 "p2_id": "707",
 "p2_name": "Zhang Shuai",
-"winner": "",
-"score": "",
+"winner": "707",
+"score": "6-1 6-4",
 "p1_country": "Germany",
 "p2_country": "China",
 "tour": "wta"

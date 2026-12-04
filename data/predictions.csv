@@ -1509,7 +1509,7 @@ match_id,tour,start,tourney,round,surface,p1_id,p1_name,p2_id,p2_name,p1_elo,p2_
 186914,wta,2026-12-03T16:30Z,Quito Open,Round 2,Clay,2346,Tatjana Maria,2177,Laura Pigossi,2404.2,2124.5,1232,769,0.7772,2026-12-01T19:21+01:00,final,2177,6-4 6-2,v3,
 186863,wta,2026-12-03T18:00Z,Open Angers Loire Trélazé,Round 2,Hard,3001,Katarina Zavatska,3508,Clara Burel,2137.6,2477.8,498,301,0.1795,2026-12-02T18:15+01:00,final,3508,7-6(11) 6-0,v3,
 186857,wta,2026-12-03T19:30Z,Open Angers Loire Trélazé,Round 2,Hard,6061,Elsa Jacquemot,14566,Aliona Falei,2273.3,2323.4,411,284,0.4444,2026-12-01T18:22+01:00,final,14566,6-1 6-2,v3,
-186877,wta,2026-12-04T12:30Z,Open Angers Loire Trélazé,Quarterfinal,Hard,5352,Mina Hodzic,707,Zhang Shuai,2106.1,2448.3,298,1042,0.1782,2026-12-04T00:15+01:00,scheduled,,,v3,
+186877,wta,2026-12-04T12:30Z,Open Angers Loire Trélazé,Quarterfinal,Hard,5352,Mina Hodzic,707,Zhang Shuai,2106.1,2448.3,298,1042,0.1782,2026-12-04T00:15+01:00,final,707,6-1 6-4,v3,
 186878,wta,2026-12-04T15:00Z,Open Angers Loire Trélazé,Quarterfinal,Hard,14566,Aliona Falei,14946,Elena Pridankina,2349.6,2324.7,285,298,0.5278,2026-12-04T00:15+01:00,scheduled,,,v3,
 186901,wta,2026-12-04T15:00Z,Quito Open,Quarterfinal,Clay,3042,Valeriya Strakhova,6209,Anastasia Zolotareva,2031.9,2183.1,772,410,0.3373,2026-12-04T00:15+01:00,scheduled,,,v3,
 186915,wta,2026-12-04T15:00Z,Quito Open,Quarterfinal,Clay,11455,Diletta Cherubini,6769,Darja Semenistaja,1992.8,2298.6,320,404,0.2032,2026-12-04T00:15+01:00,scheduled,,,v3,
