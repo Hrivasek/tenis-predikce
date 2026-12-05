@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-04T22:25:33+00:00",
+"fetched": "2026-12-05T14:08:19+00:00",
 "matches": [
 {
 "match_id": "186907",
@@ -1453,14 +1453,14 @@
 "qualifying": 0,
 "date": "2026-12-04T20:20Z",
 "time_valid": 1,
-"status": "live",
+"status": "final",
 "best_of": 3,
 "p1_id": "8681",
 "p1_name": "Weronika Falkowska",
 "p2_id": "16002",
 "p2_name": "Teodora Kostovic",
-"winner": "",
-"score": "",
+"winner": "16002",
+"score": "3-6 7-5 7-5",
 "p1_country": "Poland",
 "p2_country": "Serbia",
 "tour": "wta"
@@ -1475,7 +1475,7 @@
 "round": "Semifinal",
 "round_order": 11,
 "qualifying": 0,
-"date": "2026-12-05T14:00Z",
+"date": "2026-12-05T14:15Z",
 "time_valid": 1,
 "status": "scheduled",
 "best_of": 3,
@@ -1505,12 +1505,12 @@
 "best_of": 3,
 "p1_id": "3508",
 "p1_name": "Clara Burel",
-"p2_id": "-4",
-"p2_name": "TBD",
+"p2_id": "16002",
+"p2_name": "Teodora Kostovic",
 "winner": "",
 "score": "",
 "p1_country": "France",
-"p2_country": "",
+"p2_country": "Serbia",
 "tour": "wta"
 },
 {
