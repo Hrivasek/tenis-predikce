@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-05T22:14:29+00:00",
+"fetched": "2026-12-06T13:08:38+00:00",
 "matches": [
 {
 "match_id": "186907",
@@ -1562,30 +1562,6 @@
 "tour": "wta"
 },
 {
-"match_id": "186920",
-"event_id": "1038-2026",
-"tourney_name": "Quito Open",
-"venue": "Quito, Ecuador",
-"event_start": "20261130",
-"tourney_level": "A",
-"round": "Final",
-"round_order": 13,
-"qualifying": 0,
-"date": "2026-12-06T05:00Z",
-"time_valid": 0,
-"status": "scheduled",
-"best_of": 3,
-"p1_id": "10197",
-"p1_name": "Ipek Oz",
-"p2_id": "6769",
-"p2_name": "Darja Semenistaja",
-"winner": "",
-"score": "",
-"p1_country": "Türkiye",
-"p2_country": "Latvia",
-"tour": "wta"
-},
-{
 "match_id": "186881",
 "event_id": "801-2026",
 "tourney_name": "Open Angers Loire Trélazé",
@@ -1607,6 +1583,30 @@
 "score": "",
 "p1_country": "France",
 "p2_country": "Belarus",
+"tour": "wta"
+},
+{
+"match_id": "186920",
+"event_id": "1038-2026",
+"tourney_name": "Quito Open",
+"venue": "Quito, Ecuador",
+"event_start": "20261130",
+"tourney_level": "A",
+"round": "Final",
+"round_order": 13,
+"qualifying": 0,
+"date": "2026-12-06T16:00Z",
+"time_valid": 1,
+"status": "scheduled",
+"best_of": 3,
+"p1_id": "10197",
+"p1_name": "Ipek Oz",
+"p2_id": "6769",
+"p2_name": "Darja Semenistaja",
+"winner": "",
+"score": "",
+"p1_country": "Türkiye",
+"p2_country": "Latvia",
 "tour": "wta"
 }
 ]
