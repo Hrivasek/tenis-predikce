@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-03T09:02:18",
+"fetched": "2026-12-09T20:38:50",
 "events": [
 {
 "week": "2026-01-05",
@@ -2024,6 +2024,54 @@
 "country": "Slovakia",
 "surface": "Hard",
 "nth": 1
+},
+{
+"week": "2026-12-07",
+"name": "Kjøbenhavn Open",
+"city": "Copenhagen",
+"country": "Denmark",
+"surface": "Hard",
+"nth": 1
+},
+{
+"week": "2026-12-07",
+"name": "La Paz Open",
+"city": "La Paz",
+"country": "Bolivia",
+"surface": "Clay",
+"nth": 1
+},
+{
+"week": "2026-12-07",
+"name": "Monastir Open III",
+"city": "Monastir",
+"country": "Tunisia",
+"surface": "Hard",
+"nth": 3
+},
+{
+"week": "2026-12-07",
+"name": "Nonthaburi Challenger III",
+"city": "Nonthaburi",
+"country": "Thailand",
+"surface": "Hard",
+"nth": 3
+},
+{
+"week": "2026-12-07",
+"name": "Corcovado Tennis Open",
+"city": "Rio de Janeiro",
+"country": "Brazil",
+"surface": "Clay",
+"nth": 1
+},
+{
+"week": "2026-12-07",
+"name": "Empire Trnava Open II",
+"city": "Trnava",
+"country": "Slovakia",
+"surface": "Hard",
+"nth": 2
 }
 ]
 }

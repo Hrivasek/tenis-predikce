@@ -432,6 +432,18 @@
   "surface": "Clay",
   "tour": "atp"
  },
+ "2026CopenhagenChallenger": {
+  "candidates": [
+   "2026CopenhagenChallenger"
+  ],
+  "city": "Copenhagen",
+  "complete": false,
+  "country": "Denmark",
+  "source": "kalendář",
+  "start": "2026-12-07",
+  "surface": "Hard",
+  "tour": "atp"
+ },
  "2026CordenonsChallenger": {
   "city": "Cordenons",
   "complete": true,
@@ -795,6 +807,18 @@
   "surface": "Clay",
   "tour": "atp"
  },
+ "2026LaPazChallenger": {
+  "candidates": [
+   "2026LaPazChallenger"
+  ],
+  "city": "La Paz",
+  "complete": false,
+  "country": "Bolivia",
+  "source": "kalendář",
+  "start": "2026-12-07",
+  "surface": "Clay",
+  "tour": "atp"
+ },
  "2026LexingtonChallenger": {
   "city": "Lexington",
   "complete": true,
@@ -961,6 +985,18 @@
   "surface": "Hard",
   "tour": "atp"
  },
+ "2026Monastir3Challenger": {
+  "candidates": [
+   "2026Monastir3Challenger"
+  ],
+  "city": "Monastir",
+  "complete": false,
+  "country": "Tunisia",
+  "source": "kalendář",
+  "start": "2026-12-07",
+  "surface": "Hard",
+  "tour": "atp"
+ },
  "2026MonastirChallenger": {
   "candidates": [
    "2026MonastirChallenger"
@@ -1028,6 +1064,18 @@
   "n": 49,
   "source": "kalendář",
   "start": "2026-10-26",
+  "surface": "Hard",
+  "tour": "atp"
+ },
+ "2026Nonthaburi3Challenger": {
+  "candidates": [
+   "2026Nonthaburi3Challenger"
+  ],
+  "city": "Nonthaburi",
+  "complete": false,
+  "country": "Thailand",
+  "source": "kalendář",
+  "start": "2026-12-07",
   "surface": "Hard",
   "tour": "atp"
  },
@@ -1286,6 +1334,18 @@
   "source": "kalendář",
   "start": "2026-09-14",
   "surface": "Hard",
+  "tour": "atp"
+ },
+ "2026RiodeJaneiroChallenger": {
+  "candidates": [
+   "2026RiodeJaneiroChallenger"
+  ],
+  "city": "Rio de Janeiro",
+  "complete": false,
+  "country": "Brazil",
+  "source": "kalendář",
+  "start": "2026-12-07",
+  "surface": "Clay",
   "tour": "atp"
  },
  "2026RoanneChallenger": {
@@ -1620,6 +1680,18 @@
   "source": "kalendář",
   "start": "2026-07-06",
   "surface": "Clay",
+  "tour": "atp"
+ },
+ "2026Trnava2Challenger": {
+  "candidates": [
+   "2026Trnava2Challenger"
+  ],
+  "city": "Trnava",
+  "complete": false,
+  "country": "Slovakia",
+  "source": "kalendář",
+  "start": "2026-12-07",
+  "surface": "Hard",
   "tour": "atp"
  },
  "2026TrnavaChallenger": {
