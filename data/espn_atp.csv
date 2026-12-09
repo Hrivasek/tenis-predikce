@@ -2165,3 +2165,5 @@ match_id,event_id,tourney_name,venue,event_start,tourney_level,round,round_order
 187528,339-2026,Nitto ATP Finals,"Inalpi Arena, Turin, Italy",20261115,A,Semifinal,11,0,2026-11-21T13:40Z,final,5,3782,Carlos Alcaraz,9250,Ben Shelton,3782,3-6 6-3 7-6(1)
 187527,339-2026,Nitto ATP Finals,"Inalpi Arena, Turin, Italy",20261115,A,Semifinal,11,0,2026-11-21T19:45Z,final,5,2375,Alexander Zverev,2383,Daniil Medvedev,2375,7-6(0) 6-4
 187529,339-2026,Nitto ATP Finals,"Inalpi Arena, Turin, Italy",20261115,A,Final,13,0,2026-11-22T17:15Z,final,5,2375,Alexander Zverev,3782,Carlos Alcaraz,3782,6-2 7-6(7)
+187758,865-2026,Next Gen ATP Finals,"Centre Court, Reggio Calabria, Italy",20261209,A,Group Stage,0,0,2026-12-09T13:10Z,final,5,15473,Moise Kouame,15203,Pierluigi Basile,15473,2-4 2-4 4-1 4-3 4-3
+187759,865-2026,Next Gen ATP Finals,"Centre Court, Reggio Calabria, Italy",20261209,A,Group Stage,0,0,2026-12-09T15:45Z,final,5,13871,Rei Sakamoto,10640,Jan Kumstat,10640,4-1 4-1 4-1
