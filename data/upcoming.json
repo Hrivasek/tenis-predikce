@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-10T13:15:31+00:00",
+"fetched": "2026-12-10T15:32:14+00:00",
 "matches": [
 {
 "match_id": "187758",
@@ -109,14 +109,14 @@
 "qualifying": 0,
 "date": "2026-12-10T13:05Z",
 "time_valid": 1,
-"status": "live",
+"status": "final",
 "best_of": 5,
 "p1_id": "13871",
 "p1_name": "Rei Sakamoto",
 "p2_id": "15203",
 "p2_name": "Pierluigi Basile",
-"winner": "",
-"score": "",
+"winner": "13871",
+"score": "4-3 4-2 4-1",
 "p1_country": "Japan",
 "p2_country": "Italy",
 "tour": "atp"
@@ -131,9 +131,9 @@
 "round": "Group Stage",
 "round_order": 0,
 "qualifying": 0,
-"date": "2026-12-10T14:30Z",
+"date": "2026-12-10T14:35Z",
 "time_valid": 1,
-"status": "scheduled",
+"status": "live",
 "best_of": 5,
 "p1_id": "15473",
 "p1_name": "Moise Kouame",
