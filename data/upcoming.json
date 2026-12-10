@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-10T20:15:25+00:00",
+"fetched": "2026-12-10T21:15:25+00:00",
 "matches": [
 {
 "match_id": "187758",
@@ -157,14 +157,14 @@
 "qualifying": 0,
 "date": "2026-12-10T18:35Z",
 "time_valid": 1,
-"status": "live",
+"status": "final",
 "best_of": 5,
 "p1_id": "14601",
 "p1_name": "Federico Cina",
 "p2_id": "11457",
 "p2_name": "Joel Josef Schwaerzler",
-"winner": "",
-"score": "",
+"winner": "11457",
+"score": "4-3 4-3 2-4 4-1",
 "p1_country": "Italy",
 "p2_country": "Austria",
 "tour": "atp"
@@ -179,9 +179,9 @@
 "round": "Group Stage",
 "round_order": 0,
 "qualifying": 0,
-"date": "2026-12-10T20:20Z",
+"date": "2026-12-10T20:40Z",
 "time_valid": 1,
-"status": "scheduled",
+"status": "live",
 "best_of": 5,
 "p1_id": "11640",
 "p1_name": "Martin Landaluce",
