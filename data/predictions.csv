@@ -1530,7 +1530,7 @@ match_id,tour,start,tourney,round,surface,p1_id,p1_name,p2_id,p2_name,p1_elo,p2_
 187760,atp,2026-12-10T13:00Z,Next Gen ATP Finals,Group Stage,Hard,13871,Rei Sakamoto,15203,Pierluigi Basile,2283.6,1848.9,187,76,0.9401,2026-12-09T18:15+01:00,final,13871,4-3 4-2 4-1,v3,
 187757,atp,2026-12-10T14:30Z,Next Gen ATP Finals,Group Stage,Hard,15473,Moise Kouame,10640,Jan Kumstat,2179.4,2121.3,88,97,0.5879,2026-12-09T18:15+01:00,final,10640,4-0 4-1 4-2,v3,
 187754,atp,2026-12-10T18:30Z,Next Gen ATP Finals,Group Stage,Hard,14601,Federico Cina,11457,Joel Josef Schwaerzler,2188.1,2013.6,171,180,0.7454,2026-12-09T23:15+01:00,live,,,v3,
-187751,atp,2026-12-10T20:00Z,Next Gen ATP Finals,Group Stage,Hard,11640,Martin Landaluce,11641,Darwin Blanch,2243.8,2136.6,241,177,0.6586,2026-12-09T23:15+01:00,scheduled,,,v3,
+187751,atp,2026-12-10T20:20Z,Next Gen ATP Finals,Group Stage,Hard,11640,Martin Landaluce,11641,Darwin Blanch,2243.8,2136.6,241,177,0.6586,2026-12-09T23:15+01:00,scheduled,,,v3,
 187750,atp,2026-12-11T05:00Z,Next Gen ATP Finals,Group Stage,Hard,11640,Martin Landaluce,14601,Federico Cina,2243.8,2188.1,241,171,0.5844,2026-12-09T23:15+01:00,scheduled,,,v3,
 187755,atp,2026-12-11T05:00Z,Next Gen ATP Finals,Group Stage,Hard,11641,Darwin Blanch,11457,Joel Josef Schwaerzler,2136.6,2013.6,177,180,0.6803,2026-12-09T23:15+01:00,scheduled,,,v3,
 187756,atp,2026-12-11T05:00Z,Next Gen ATP Finals,Group Stage,Hard,15473,Moise Kouame,13871,Rei Sakamoto,2125.5,2285.3,89,188,0.2723,2026-12-10T17:16+01:00,scheduled,,,v3,
