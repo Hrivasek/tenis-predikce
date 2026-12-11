@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-11T19:16:43+00:00",
+"fetched": "2026-12-11T20:39:07+00:00",
 "matches": [
 {
 "match_id": "187758",
@@ -253,14 +253,14 @@
 "qualifying": 0,
 "date": "2026-12-11T18:30Z",
 "time_valid": 1,
-"status": "live",
+"status": "final",
 "best_of": 5,
 "p1_id": "11640",
 "p1_name": "Martin Landaluce",
 "p2_id": "14601",
 "p2_name": "Federico Cina",
-"winner": "",
-"score": "",
+"winner": "11640",
+"score": "4-3 4-0 4-3",
 "p1_country": "Spain",
 "p2_country": "Italy",
 "tour": "atp"
@@ -275,9 +275,9 @@
 "round": "Group Stage",
 "round_order": 0,
 "qualifying": 0,
-"date": "2026-12-11T20:00Z",
+"date": "2026-12-11T20:20Z",
 "time_valid": 1,
-"status": "scheduled",
+"status": "live",
 "best_of": 5,
 "p1_id": "11641",
 "p1_name": "Darwin Blanch",
