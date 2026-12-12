@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-12T17:21:13+00:00",
+"fetched": "2026-12-12T18:19:09+00:00",
 "matches": [
 {
 "match_id": "187758",
@@ -299,9 +299,9 @@
 "round": "Semifinal",
 "round_order": 11,
 "qualifying": 0,
-"date": "2026-12-12T18:00Z",
+"date": "2026-12-12T18:05Z",
 "time_valid": 1,
-"status": "scheduled",
+"status": "live",
 "best_of": 5,
 "p1_id": "11640",
 "p1_name": "Martin Landaluce",
@@ -687,14 +687,14 @@
 "time_valid": 0,
 "status": "scheduled",
 "best_of": 3,
-"p1_id": "-3",
-"p1_name": "TBD",
-"p2_id": "-4",
-"p2_name": "TBD",
+"p1_id": "3182",
+"p1_name": "Ekaterina Alexandrova",
+"p2_id": "8681",
+"p2_name": "Weronika Falkowska",
 "winner": "",
 "score": "",
-"p1_country": "",
-"p2_country": "",
+"p1_country": "Russia",
+"p2_country": "Poland",
 "tour": "wta"
 },
 {
