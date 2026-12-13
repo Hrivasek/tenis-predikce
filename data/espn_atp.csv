@@ -2179,3 +2179,4 @@ match_id,event_id,tourney_name,venue,event_start,tourney_level,round,round_order
 187755,865-2026,Next Gen ATP Finals,"Centre Court, Reggio Calabria, Italy",20261209,A,Group Stage,0,0,2026-12-11T20:20Z,final,5,11641,Darwin Blanch,11457,Joel Josef Schwaerzler,11641,4-1 2-4 4-3 4-3
 187763,865-2026,Next Gen ATP Finals,"Centre Court, Reggio Calabria, Italy",20261209,A,Semifinal,11,0,2026-12-12T18:05Z,final,5,11640,Martin Landaluce,13871,Rei Sakamoto,11640,4-0 3-4 4-2 4-3
 187762,865-2026,Next Gen ATP Finals,"Centre Court, Reggio Calabria, Italy",20261209,A,Semifinal,11,0,2026-12-12T20:10Z,final,5,10640,Jan Kumstat,11641,Darwin Blanch,11641,1-4 4-1 4-3 4-2
+187768,865-2026,Next Gen ATP Finals,"Centre Court, Reggio Calabria, Italy",20261209,A,Final,13,0,2026-12-13T16:10Z,final,5,11640,Martin Landaluce,11641,Darwin Blanch,11640,4-0 4-2 3-4 4-2
