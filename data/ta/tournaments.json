@@ -2032,6 +2032,18 @@
   "surface": "Clay",
   "tour": "wta"
  },
+ "2026WTALimoges125": {
+  "candidates": [
+   "2026WTALimoges125"
+  ],
+  "city": "Limoges",
+  "complete": false,
+  "country": "France",
+  "source": "kalendář",
+  "start": "2026-12-14",
+  "surface": "Hard",
+  "tour": "wta"
+ },
  "2026WTALisbon125": {
   "city": "Lisbon",
   "complete": true,
