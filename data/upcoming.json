@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-15T16:28:58+00:00",
+"fetched": "2026-12-15T18:35:56+00:00",
 "matches": [
 {
 "match_id": "187766",
@@ -325,7 +325,7 @@
 "qualifying": 0,
 "date": "2026-12-15T17:15Z",
 "time_valid": 1,
-"status": "scheduled",
+"status": "live",
 "best_of": 3,
 "p1_id": "3182",
 "p1_name": "Ekaterina Alexandrova",
