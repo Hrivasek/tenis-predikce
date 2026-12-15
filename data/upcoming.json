@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-15T21:15:23+00:00",
+"fetched": "2026-12-15T22:15:26+00:00",
 "matches": [
 {
 "match_id": "187766",
@@ -373,14 +373,14 @@
 "qualifying": 0,
 "date": "2026-12-15T20:15Z",
 "time_valid": 1,
-"status": "live",
+"status": "final",
 "best_of": 3,
 "p1_id": "2910",
 "p1_name": "Greet Minnen",
 "p2_id": "13369",
 "p2_name": "Gina Feistel",
-"winner": "",
-"score": "",
+"winner": "2910",
+"score": "6-1 6-4",
 "p1_country": "Belgium",
 "p2_country": "Poland",
 "tour": "wta"
@@ -519,13 +519,13 @@
 "time_valid": 1,
 "status": "scheduled",
 "best_of": 3,
-"p1_id": "-3",
-"p1_name": "TBD",
+"p1_id": "2910",
+"p1_name": "Greet Minnen",
 "p2_id": "10501",
 "p2_name": "Maria Timofeeva",
 "winner": "",
 "score": "",
-"p1_country": "",
+"p1_country": "Belgium",
 "p2_country": "Uzbekistan",
 "tour": "wta"
 },
