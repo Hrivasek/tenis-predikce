@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-16T12:15:29+00:00",
+"fetched": "2026-12-16T13:15:47+00:00",
 "matches": [
 {
 "match_id": "187766",
@@ -421,14 +421,14 @@
 "qualifying": 0,
 "date": "2026-12-16T11:55Z",
 "time_valid": 1,
-"status": "live",
+"status": "final",
 "best_of": 3,
 "p1_id": "707",
 "p1_name": "Zhang Shuai",
 "p2_id": "14444",
 "p2_name": "Julia Avdeeva",
-"winner": "",
-"score": "",
+"winner": "707",
+"score": "6-1 6-3",
 "p1_country": "China",
 "p2_country": "Russia",
 "tour": "wta"
@@ -443,9 +443,9 @@
 "round": "Round 1",
 "round_order": 1,
 "qualifying": 0,
-"date": "2026-12-16T13:00Z",
+"date": "2026-12-16T13:05Z",
 "time_valid": 1,
-"status": "scheduled",
+"status": "live",
 "best_of": 3,
 "p1_id": "2929",
 "p1_name": "Sara Sorribes Tormo",
