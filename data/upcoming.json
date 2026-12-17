@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-17T17:09:23+00:00",
+"fetched": "2026-12-17T20:32:31+00:00",
 "matches": [
 {
 "match_id": "187766",
@@ -661,14 +661,14 @@
 "qualifying": 0,
 "date": "2026-12-17T16:55Z",
 "time_valid": 1,
-"status": "live",
+"status": "final",
 "best_of": 3,
 "p1_id": "5161",
 "p1_name": "Alice Tubello",
 "p2_id": "2929",
 "p2_name": "Sara Sorribes Tormo",
-"winner": "",
-"score": "",
+"winner": "5161",
+"score": "6-3 6-1",
 "p1_country": "France",
 "p2_country": "Spain",
 "tour": "wta"
@@ -761,12 +761,12 @@
 "best_of": 3,
 "p1_id": "3182",
 "p1_name": "Ekaterina Alexandrova",
-"p2_id": "-4",
-"p2_name": "TBD",
+"p2_id": "5161",
+"p2_name": "Alice Tubello",
 "winner": "",
 "score": "",
 "p1_country": "Russia",
-"p2_country": "",
+"p2_country": "France",
 "tour": "wta"
 },
 {
