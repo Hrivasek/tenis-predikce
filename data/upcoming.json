@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-17T15:15:39+00:00",
+"fetched": "2026-12-17T16:15:32+00:00",
 "matches": [
 {
 "match_id": "187766",
@@ -613,14 +613,14 @@
 "qualifying": 0,
 "date": "2026-12-17T13:50Z",
 "time_valid": 1,
-"status": "live",
+"status": "final",
 "best_of": 3,
 "p1_id": "3286",
 "p1_name": "Jessika Ponchet",
 "p2_id": "2506",
 "p2_name": "Anna-Lena Friedsam",
-"winner": "",
-"score": "",
+"winner": "3286",
+"score": "6-3 6-4",
 "p1_country": "France",
 "p2_country": "Germany",
 "tour": "wta"
@@ -635,9 +635,9 @@
 "round": "Round 2",
 "round_order": 2,
 "qualifying": 0,
-"date": "2026-12-17T15:30Z",
+"date": "2026-12-17T15:35Z",
 "time_valid": 1,
-"status": "scheduled",
+"status": "live",
 "best_of": 3,
 "p1_id": "3182",
 "p1_name": "Ekaterina Alexandrova",
@@ -737,12 +737,12 @@
 "best_of": 3,
 "p1_id": "3705",
 "p1_name": "Joanna Garland",
-"p2_id": "-4",
-"p2_name": "TBD",
+"p2_id": "3286",
+"p2_name": "Jessika Ponchet",
 "winner": "",
 "score": "",
 "p1_country": "Chinese Taipei",
-"p2_country": "",
+"p2_country": "France",
 "tour": "wta"
 },
 {
