@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-09T20:38:50",
+"fetched": "2026-12-17T09:03:39",
 "events": [
 {
 "week": "2026-01-05",
@@ -27,7 +27,7 @@
 },
 {
 "week": "2026-01-05",
-"name": "Nonthaburi Challenger",
+"name": "Bangkok Open I",
 "city": "Nonthaburi",
 "country": "Thailand",
 "surface": "Hard",
@@ -43,7 +43,7 @@
 },
 {
 "week": "2026-01-12",
-"name": "Nonthaburi Challenger II",
+"name": "Bangkok Open II",
 "city": "Nonthaburi",
 "country": "Thailand",
 "surface": "Hard",
@@ -2051,7 +2051,7 @@
 },
 {
 "week": "2026-12-07",
-"name": "Nonthaburi Challenger III",
+"name": "Bangkok Open III",
 "city": "Nonthaburi",
 "country": "Thailand",
 "surface": "Hard",
@@ -2072,6 +2072,38 @@
 "country": "Slovakia",
 "surface": "Hard",
 "nth": 2
+},
+{
+"week": "2026-12-14",
+"name": "Blumenau Open",
+"city": "Blumenau",
+"country": "Brazil",
+"surface": "Clay",
+"nth": 1
+},
+{
+"week": "2026-12-14",
+"name": "A-Rete Park Challenger",
+"city": "Guanzate",
+"country": "Italy",
+"surface": "Hard",
+"nth": 1
+},
+{
+"week": "2026-12-14",
+"name": "La Paz Open II",
+"city": "La Paz",
+"country": "Bolivia",
+"surface": "Clay",
+"nth": 2
+},
+{
+"week": "2026-12-14",
+"name": "Bangkok Open IV",
+"city": "Nonthaburi",
+"country": "Thailand",
+"surface": "Hard",
+"nth": 4
 }
 ]
 }

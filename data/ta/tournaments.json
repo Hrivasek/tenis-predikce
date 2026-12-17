@@ -115,6 +115,18 @@
   "surface": "Hard",
   "tour": "atp"
  },
+ "2026BlumenauChallenger": {
+  "candidates": [
+   "2026BlumenauChallenger"
+  ],
+  "city": "Blumenau",
+  "complete": false,
+  "country": "Brazil",
+  "source": "kalendář",
+  "start": "2026-12-14",
+  "surface": "Clay",
+  "tour": "atp"
+ },
  "2026Bogota2Challenger": {
   "candidates": [
    "2026Bogota2Challenger"
@@ -602,6 +614,18 @@
   "surface": "",
   "tour": "atp"
  },
+ "2026GuanzateChallenger": {
+  "candidates": [
+   "2026GuanzateChallenger"
+  ],
+  "city": "Guanzate",
+  "complete": false,
+  "country": "Italy",
+  "source": "kalendář",
+  "start": "2026-12-14",
+  "surface": "Hard",
+  "tour": "atp"
+ },
  "2026GuayaquilChallenger": {
   "city": "Guayaquil",
   "complete": true,
@@ -804,6 +828,18 @@
   "n": 46,
   "source": "kalendář",
   "start": "2026-05-25",
+  "surface": "Clay",
+  "tour": "atp"
+ },
+ "2026LaPaz2Challenger": {
+  "candidates": [
+   "2026LaPaz2Challenger"
+  ],
+  "city": "La Paz",
+  "complete": false,
+  "country": "Bolivia",
+  "source": "kalendář",
+  "start": "2026-12-14",
   "surface": "Clay",
   "tour": "atp"
  },
@@ -1076,6 +1112,18 @@
   "country": "Thailand",
   "source": "kalendář",
   "start": "2026-12-07",
+  "surface": "Hard",
+  "tour": "atp"
+ },
+ "2026Nonthaburi4Challenger": {
+  "candidates": [
+   "2026Nonthaburi4Challenger"
+  ],
+  "city": "Nonthaburi",
+  "complete": false,
+  "country": "Thailand",
+  "source": "kalendář",
+  "start": "2026-12-14",
   "surface": "Hard",
   "tour": "atp"
  },
