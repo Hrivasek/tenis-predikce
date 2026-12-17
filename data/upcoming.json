@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-17T13:15:29+00:00",
+"fetched": "2026-12-17T14:15:52+00:00",
 "matches": [
 {
 "match_id": "187766",
@@ -589,14 +589,14 @@
 "qualifying": 0,
 "date": "2026-12-17T12:30Z",
 "time_valid": 1,
-"status": "live",
+"status": "final",
 "best_of": 3,
 "p1_id": "17027",
 "p1_name": "Aneta Kucmova",
 "p2_id": "12171",
 "p2_name": "Jenny Lim",
-"winner": "",
-"score": "",
+"winner": "12171",
+"score": "6-1 6-1",
 "p1_country": "Czechia",
 "p2_country": "France",
 "tour": "wta"
@@ -611,9 +611,9 @@
 "round": "Round 2",
 "round_order": 2,
 "qualifying": 0,
-"date": "2026-12-17T14:00Z",
+"date": "2026-12-17T13:50Z",
 "time_valid": 1,
-"status": "scheduled",
+"status": "live",
 "best_of": 3,
 "p1_id": "3286",
 "p1_name": "Jessika Ponchet",
@@ -713,12 +713,12 @@
 "best_of": 3,
 "p1_id": "707",
 "p1_name": "Zhang Shuai",
-"p2_id": "-4",
-"p2_name": "TBD",
+"p2_id": "12171",
+"p2_name": "Jenny Lim",
 "winner": "",
 "score": "",
 "p1_country": "China",
-"p2_country": "",
+"p2_country": "France",
 "tour": "wta"
 },
 {
