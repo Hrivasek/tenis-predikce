@@ -1556,7 +1556,7 @@ match_id,tour,start,tourney,round,surface,p1_id,p1_name,p2_id,p2_name,p1_elo,p2_
 187588,wta,2026-12-16T15:20Z,Open BLS de Limoges,Round 1,Hard,14947,Amandine Monnot,3286,Jessika Ponchet,2164.8,2282.8,264,604,0.3712,2026-12-12T20:17+01:00,final,3286,6-4 6-1,v3,
 187610,wta,2026-12-16T17:30Z,Open BLS de Limoges,Round 2,Hard,8411,Lisa Pigato,18648,Liv Boulard,2305.4,1620.7,351,53,0.9552,2026-12-14T23:15+01:00,final,8411,6-4 6-1,v3,
 187609,wta,2026-12-16T18:30Z,Open BLS de Limoges,Round 2,Hard,2910,Greet Minnen,10501,Maria Timofeeva,2439.6,2540.1,595,353,0.3896,2026-12-15T23:15+01:00,final,2910,7-5 6-3,v3,
-187608,wta,2026-12-17T09:00Z,Open BLS de Limoges,Round 2,Hard,3705,Joanna Garland,2282,Ekaterine Gorgodze,2400.9,2184.5,394,938,0.7244,2026-12-15T14:15+01:00,scheduled,,,v3,
+187608,wta,2026-12-17T09:00Z,Open BLS de Limoges,Round 2,Hard,3705,Joanna Garland,2282,Ekaterine Gorgodze,2400.9,2184.5,394,938,0.7244,2026-12-15T14:15+01:00,live,,,v3,
 187614,wta,2026-12-17T10:30Z,Open BLS de Limoges,Round 2,Hard,707,Zhang Shuai,17702,Vendula Valdmannova,2446.6,2339.5,1045,118,0.6173,2026-12-16T22:28+01:00,scheduled,,,v3,
 187606,wta,2026-12-17T11:30Z,Open BLS de Limoges,Round 2,Hard,17027,Aneta Kucmova,12171,Jenny Lim,1870.7,2036.8,7,191,0.3226,2026-12-14T23:15+01:00,scheduled,,,v3,
 187607,wta,2026-12-17T13:00Z,Open BLS de Limoges,Round 2,Hard,3286,Jessika Ponchet,2506,Anna-Lena Friedsam,2295.0,2228.3,605,650,0.5738,2026-12-16T22:28+01:00,scheduled,,,v3,
