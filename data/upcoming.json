@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-18T10:26:33+00:00",
+"fetched": "2026-12-18T11:15:31+00:00",
 "matches": [
 {
 "match_id": "187766",
@@ -683,9 +683,9 @@
 "round": "Quarterfinal",
 "round_order": 10,
 "qualifying": 0,
-"date": "2026-12-18T10:30Z",
+"date": "2026-12-18T10:35Z",
 "time_valid": 1,
-"status": "scheduled",
+"status": "live",
 "best_of": 3,
 "p1_id": "8411",
 "p1_name": "Lisa Pigato",
