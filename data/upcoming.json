@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-20T17:15:45+00:00",
+"fetched": "2026-12-20T18:15:36+00:00",
 "matches": [
 {
 "match_id": "187766",
@@ -829,14 +829,14 @@
 "qualifying": 0,
 "date": "2026-12-20T15:00Z",
 "time_valid": 1,
-"status": "live",
+"status": "final",
 "best_of": 3,
 "p1_id": "3182",
 "p1_name": "Ekaterina Alexandrova",
 "p2_id": "3705",
 "p2_name": "Joanna Garland",
-"winner": "",
-"score": "",
+"winner": "3182",
+"score": "7-6(5) 4-6 6-3",
 "p1_country": "Russia",
 "p2_country": "Chinese Taipei",
 "tour": "wta"
