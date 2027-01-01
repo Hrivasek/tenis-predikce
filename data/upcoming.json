@@ -1,5 +1,5 @@
 {
-"fetched": "2027-01-01T06:22:20+00:00",
+"fetched": "2027-01-01T07:24:41+00:00",
 "matches": [
 {
 "match_id": "188948",
@@ -253,14 +253,14 @@
 "qualifying": 1,
 "date": "2027-01-01T04:05Z",
 "time_valid": 1,
-"status": "live",
+"status": "final",
 "best_of": 3,
 "p1_id": "10501",
 "p1_name": "Maria Timofeeva",
 "p2_id": "16002",
 "p2_name": "Teodora Kostovic",
-"winner": "",
-"score": "",
+"winner": "10501",
+"score": "7-6(6) 7-6(4)",
 "p1_country": "Uzbekistan",
 "p2_country": "Serbia",
 "tour": "wta"
@@ -687,13 +687,13 @@
 "time_valid": 1,
 "status": "scheduled",
 "best_of": 3,
-"p1_id": "-3",
-"p1_name": "TBD",
+"p1_id": "10501",
+"p1_name": "Maria Timofeeva",
 "p2_id": "2617",
 "p2_name": "Jil Teichmann",
 "winner": "",
 "score": "",
-"p1_country": "",
+"p1_country": "Uzbekistan",
 "p2_country": "Switzerland",
 "tour": "wta"
 },
